@@ -33,7 +33,7 @@
 
 ## Dart 
 
-- [pounat/absorb](https://github.com/pounat/absorb) - A cross platform Audiobookshelf client for Android and iOS
+- [pounat/absorb](https://github.com/pounat/absorb) - A cross platform Audiobookshelf & BookOrbit client for Android and iOS
 
 ## Go 
 
