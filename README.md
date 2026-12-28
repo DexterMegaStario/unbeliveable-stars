@@ -64,6 +64,7 @@
 
 ## Python 
 
+- [pallets/flask](https://github.com/pallets/flask) - The Python micro framework for building web applications.
 - [python/buildmaster-config](https://github.com/python/buildmaster-config) - Configuration for buildbot.python.org
 - [vinta/awesome-python](https://github.com/vinta/awesome-python) - The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [python/pythondotorg](https://github.com/python/pythondotorg) - Source code for python.org
