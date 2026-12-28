@@ -16,6 +16,7 @@
 - [cpp](#cpp)
 - [electron](#electron)
 - [esp32](#esp32)
+- [flask](#flask)
 - [framework](#framework)
 - [game-development](#game-development)
 - [game-engine](#game-engine)
@@ -97,6 +98,10 @@
 ## esp32 
 
 - [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVML (LVGL XML) using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and 
+
+## flask 
+
+- [pallets/flask](https://github.com/pallets/flask) - The Python micro framework for building web applications.
 
 ## framework 
 
@@ -215,6 +220,7 @@
 
 ## python 
 
+- [pallets/flask](https://github.com/pallets/flask) - The Python micro framework for building web applications.
 - [vinta/awesome-python](https://github.com/vinta/awesome-python) - The definitive list that answers "I want to do X in Python, which tool should I use?"
 - [python/pythondotorg](https://github.com/python/pythondotorg) - Source code for python.org
 - [python/pyperformance](https://github.com/python/pyperformance) - Python Performance Benchmark Suite
