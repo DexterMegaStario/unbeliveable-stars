@@ -7,12 +7,14 @@
 
 - [agentic-ai](#agentic-ai)
 - [ai](#ai)
+- [ai-agent](#ai-agent)
 - [api](#api)
 - [awesome](#awesome)
 - [awesome-list](#awesome-list)
 - [c](#c)
 - [cli](#cli)
 - [cpp](#cpp)
+- [electron](#electron)
 - [esp32](#esp32)
 - [framework](#framework)
 - [game-development](#game-development)
@@ -30,6 +32,7 @@
 - [linux](#linux)
 - [llm](#llm)
 - [macos](#macos)
+- [mcp](#mcp)
 - [nodejs](#nodejs)
 - [others](#others)
 - [portfolio](#portfolio)
@@ -53,6 +56,10 @@
 ## ai 
 
 - [charmbracelet/crush](https://github.com/charmbracelet/crush) - Glamourous agentic coding for all 💘
+
+## ai-agent 
+
+- [nickytonline/clawcut](https://github.com/nickytonline/clawcut) - Local desktop editor for narrated work demos with agentic workflows.
 
 ## api 
 
@@ -82,6 +89,10 @@
 ## cpp 
 
 - [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVML (LVGL XML) using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and 
+
+## electron 
+
+- [nickytonline/clawcut](https://github.com/nickytonline/clawcut) - Local desktop editor for narrated work demos with agentic workflows.
 
 ## esp32 
 
@@ -127,6 +138,7 @@
 
 ## hacktoberfest 
 
+- [vn7n24fzkq/github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) - A tool to generate your GitHub summary card for profile README
 - [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) - A powerful little TUI framework 🏗
 - [containrrr/shoutrrr](https://github.com/containrrr/shoutrrr) - Notification library for gophers and their furry friends.
 - [fastify/fastify](https://github.com/fastify/fastify) - Fast and low overhead web framework, for Node.js
@@ -159,6 +171,10 @@
 
 - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook
 
+## mcp 
+
+- [nickytonline/clawcut](https://github.com/nickytonline/clawcut) - Local desktop editor for narrated work demos with agentic workflows.
+
 ## nodejs 
 
 - [fastify/fastify](https://github.com/fastify/fastify) - Fast and low overhead web framework, for Node.js
@@ -166,6 +182,7 @@
 
 ## others 
 
+- [huanchain/awesome-design-systems](https://github.com/huanchain/awesome-design-systems) - A collection of awesome design systems
 - [GitBruno/ImMidiMapper](https://github.com/GitBruno/ImMidiMapper) - Map any Dear ImGui control to a MIDI CC
 - [python/buildmaster-config](https://github.com/python/buildmaster-config) - Configuration for buildbot.python.org
 - [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, a
