@@ -48,6 +48,7 @@
 
 ## JavaScript 
 
+- [nickytonline/clawcut](https://github.com/nickytonline/clawcut) - Local desktop editor for narrated work demos with agentic workflows.
 - [reuters-graphics/spectre](https://github.com/reuters-graphics/spectre) - Spectre — cross-browser UI-audit harness for Reuters graphics projects. Runs a Playwright audit across your routes on emulated devices and produces a browsable HTML report, screenshots, pixel-diffs, a
 - [aboard-io/stellate](https://github.com/aboard-io/stellate) - A generative music instrument: 274 genres as points in a deterministic vector space, sampled from General MIDI with per-voice Faust effects, rendered live in the browser. Draw a path across a star map
 - [fastify/fastify](https://github.com/fastify/fastify) - Fast and low overhead web framework, for Node.js
@@ -56,6 +57,7 @@
 
 ## Others 
 
+- [huanchain/awesome-design-systems](https://github.com/huanchain/awesome-design-systems) - A collection of awesome design systems
 - [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) - 😎 A curated list of awesome GitHub Profile which updates in real time
 - [rishichitnis007/awesome-python-repositories](https://github.com/rishichitnis007/awesome-python-repositories) - A curated list of useful tools for Python
 - [rishichitnis007/awesome-github-profile-actions](https://github.com/rishichitnis007/awesome-github-profile-actions) - 😎 A curated list of Awesome github profile actions
@@ -87,6 +89,7 @@
 
 ## TypeScript 
 
+- [vn7n24fzkq/github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) - A tool to generate your GitHub summary card for profile README
 - [microcmsio/microcms-js-sdk](https://github.com/microcmsio/microcms-js-sdk) - microCMS JavaScript SDK.
 - [diegomura/react-pdf](https://github.com/diegomura/react-pdf) - 📄  Create PDF files using React
 - [Xunnamius/next-test-api-route-handler](https://github.com/Xunnamius/next-test-api-route-handler) - 🔧 Confidently unit and integration test your Next.js API routes/handlers in an isolated Next.js-like environment with buttery-smooth DX
