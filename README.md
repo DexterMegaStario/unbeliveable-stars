@@ -49,6 +49,7 @@
 
 ## JavaScript 
 
+- [rohingosling/canyon-lander](https://github.com/rohingosling/canyon-lander) - Land a lunar lander on a landing pad, in a canyon. Try not to blow up.
 - [nickytonline/clawcut](https://github.com/nickytonline/clawcut) - Local desktop editor for narrated work demos with agentic workflows.
 - [reuters-graphics/spectre](https://github.com/reuters-graphics/spectre) - Spectre — cross-browser UI-audit harness for Reuters graphics projects. Runs a Playwright audit across your routes on emulated devices and produces a browsable HTML report, screenshots, pixel-diffs, a
 - [aboard-io/stellate](https://github.com/aboard-io/stellate) - A generative music instrument: 274 genres as points in a deterministic vector space, sampled from General MIDI with per-voice Faust effects, rendered live in the browser. Draw a path across a star map
