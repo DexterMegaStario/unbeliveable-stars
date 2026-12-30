@@ -196,6 +196,7 @@
 
 ## others 
 
+- [rohingosling/canyon-lander](https://github.com/rohingosling/canyon-lander) - Land a lunar lander on a landing pad, in a canyon. Try not to blow up.
 - [huanchain/awesome-design-systems](https://github.com/huanchain/awesome-design-systems) - A collection of awesome design systems
 - [GitBruno/ImMidiMapper](https://github.com/GitBruno/ImMidiMapper) - Map any Dear ImGui control to a MIDI CC
 - [python/buildmaster-config](https://github.com/python/buildmaster-config) - Configuration for buildbot.python.org
